@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "jjkspells"
+version = "1.0.0"
+displayName = "JJK Spells (Iron's Spells addon)"
+authors = "you"
+description = '''
+Техники из «Магической битвы» как заклинания Iron's Spells 'n Spellbooks:
+Хигурума (суд), Сукуна (разрезы и пламя), Махорага (адаптация).
+'''
+
+[[dependencies.jjkspells]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.jjkspells]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.jjkspells]]
+modId = "irons_spellbooks"
+type = "required"
+versionRange = "[3.16,)"
+ordering = "AFTER"
+side = "BOTH"
